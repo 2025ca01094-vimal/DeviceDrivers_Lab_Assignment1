@@ -1,0 +1,1 @@
+kmemleak debugfs not present - rebuild/boot a kernel with CONFIG_DEBUG_KMEMLEAK=y to run this check

@@ -1,0 +1,10 @@
+[17795.099973] FS-Cache: N-cookie d=000000007cec0cac n=00000000676c34c4
+[17795.100314] FS-Cache: N-key=[10] '34323936373136363137'
+[17940.363337] WARNING: /usr/share/zoneinfo/Asia/Calcutta not found. Is the tzdata package installed?
+[17940.653333] WARNING: /usr/share/zoneinfo/Asia/Calcutta not found. Is the tzdata package installed?
+[18047.123070] bitsmon: loaded, major=243 minor=0, interval_ms=1000
+[18047.123137] bitsmon: worker thread started (pid 18078)
+[18052.123911] bitsmon: stats n=5 min=1030ms max=1086ms avg=1048ms
+[18057.163527] bitsmon: stats n=13 min=269ms max=1039ms avg=397ms
+[18060.383629] bitsmon: worker thread stopping
+[18060.385263] bitsmon: unloaded

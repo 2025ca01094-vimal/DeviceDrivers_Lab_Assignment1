@@ -1,0 +1,1 @@
+cmd_/home/vgopu/bits/bits-ddrv/bits-ddrv/ch09-bitsmon/bitsmon.ko := ld -r -m elf_x86_64  --build-id=sha1  -T scripts/module.lds -o /home/vgopu/bits/bits-ddrv/bits-ddrv/ch09-bitsmon/bitsmon.ko /home/vgopu/bits/bits-ddrv/bits-ddrv/ch09-bitsmon/bitsmon.o /home/vgopu/bits/bits-ddrv/bits-ddrv/ch09-bitsmon/bitsmon.mod.o;  true

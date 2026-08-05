@@ -1,0 +1,10 @@
+[19384.780024] init: (12757) ERROR: InitCreateProcessUtilityVm:1743: write failed 32
+[19384.780573] init: (12724) ERROR: InitCreateProcessUtilityVm:1743: write failed 32
+[19386.970441] init: (12739) ERROR: InitCreateProcessUtilityVm:1743: write failed 32
+[19387.855202] init: (12748) ERROR: InitCreateProcessUtilityVm:1743: write failed 32
+[19418.450820] bitsmem: loaded, major=243 minor=0, obj_size=64
+[19527.776840] bitsmem: bench kmalloc_64k=152ns kmalloc_1m=738ns vmalloc_64k=1554ns vmalloc_1m=19604ns
+[19581.565596] bitsmem: unloaded, freed 600 outstanding record(s)
+[19654.129240] bitsmem: loaded, major=243 minor=0, obj_size=64
+[19655.175196] bitsmem: bench kmalloc_64k=185ns kmalloc_1m=1241ns vmalloc_64k=1586ns vmalloc_1m=23355ns
+[19655.196731] bitsmem: unloaded, freed 600 outstanding record(s)

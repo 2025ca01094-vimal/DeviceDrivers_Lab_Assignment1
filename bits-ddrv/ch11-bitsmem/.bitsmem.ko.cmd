@@ -1,0 +1,1 @@
+cmd_/home/vgopu/bits/bits-ddrv/bits-ddrv/ch11-bitsmem/bitsmem.ko := ld -r -m elf_x86_64  --build-id=sha1  -T scripts/module.lds -o /home/vgopu/bits/bits-ddrv/bits-ddrv/ch11-bitsmem/bitsmem.ko /home/vgopu/bits/bits-ddrv/bits-ddrv/ch11-bitsmem/bitsmem.o /home/vgopu/bits/bits-ddrv/bits-ddrv/ch11-bitsmem/bitsmem.mod.o;  true

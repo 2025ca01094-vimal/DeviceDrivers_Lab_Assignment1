@@ -1,0 +1,20 @@
+[17794.708945] FS-Cache: Duplicate cookie detected
+[17794.709790] FS-Cache: O-cookie c=00000000a0683f1e [p=000000008d4dea41 fl=222 nc=0 na=1]
+[17794.710409] FS-Cache: O-cookie d=000000007cec0cac n=00000000024c2662
+[17794.710998] FS-Cache: O-key=[10] '34323936373136353738'
+[17794.711680] FS-Cache: N-cookie c=00000000fc017e8f [p=000000008d4dea41 fl=2 nc=0 na=1]
+[17794.712497] FS-Cache: N-cookie d=000000007cec0cac n=00000000d8440c73
+[17794.712989] FS-Cache: N-key=[10] '34323936373136353738'
+[17795.083542] WARNING: /usr/share/zoneinfo/Asia/Calcutta not found. Is the tzdata package installed?
+[17795.097109] FS-Cache: Duplicate cookie detected
+[17795.097477] FS-Cache: O-cookie c=0000000037be6310 [p=000000008d4dea41 fl=222 nc=0 na=1]
+[17795.098369] FS-Cache: O-cookie d=000000007cec0cac n=0000000003e27d2e
+[17795.099027] FS-Cache: O-key=[10] '34323936373136363137'
+[17795.099485] FS-Cache: N-cookie c=000000005789c083 [p=000000008d4dea41 fl=2 nc=0 na=1]
+[17795.099973] FS-Cache: N-cookie d=000000007cec0cac n=00000000676c34c4
+[17795.100314] FS-Cache: N-key=[10] '34323936373136363137'
+[17940.363337] WARNING: /usr/share/zoneinfo/Asia/Calcutta not found. Is the tzdata package installed?
+[17940.653333] WARNING: /usr/share/zoneinfo/Asia/Calcutta not found. Is the tzdata package installed?
+[18047.123070] bitsmon: loaded, major=243 minor=0, interval_ms=1000
+[18047.123137] bitsmon: worker thread started (pid 18078)
+[18052.123911] bitsmon: stats n=5 min=1030ms max=1086ms avg=1048ms

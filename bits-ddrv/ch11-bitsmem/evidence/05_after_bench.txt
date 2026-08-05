@@ -1,0 +1,2 @@
+outstanding=600 hwm=1000 obj_size=64
+bench_ns: kmalloc_64k=185 kmalloc_1m=1241 vmalloc_64k=1586 vmalloc_1m=23355

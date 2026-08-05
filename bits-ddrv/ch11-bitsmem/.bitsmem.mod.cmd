@@ -1,0 +1,1 @@
+cmd_/home/vgopu/bits/bits-ddrv/bits-ddrv/ch11-bitsmem/bitsmem.mod := { echo  /home/vgopu/bits/bits-ddrv/bits-ddrv/ch11-bitsmem/bitsmem.o;  echo; } > /home/vgopu/bits/bits-ddrv/bits-ddrv/ch11-bitsmem/bitsmem.mod

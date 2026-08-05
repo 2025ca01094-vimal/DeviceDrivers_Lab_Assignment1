@@ -1,0 +1,1 @@
+cmd_/home/vgopu/bits/bits-ddrv/bits-ddrv/ch09-bitsmon/Module.symvers := sed 's/ko$$/o/' /home/vgopu/bits/bits-ddrv/bits-ddrv/ch09-bitsmon/modules.order | scripts/mod/modpost -m -a -E  -o /home/vgopu/bits/bits-ddrv/bits-ddrv/ch09-bitsmon/Module.symvers -e    -T -
